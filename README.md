@@ -17,10 +17,10 @@ It utilizes the CoreXY mechanism for smooth and fast 3D printing.
 
 ## ***Assembly***
  
-
+![alt text](Images/Assembly.png)
 ## Belt Path
 
-
+![alt text](Images/belt.png)
 
 
 ## Why it was made?
