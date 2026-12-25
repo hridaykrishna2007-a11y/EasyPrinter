@@ -18,6 +18,8 @@ It utilizes the CoreXY mechanism for smooth and fast 3D printing.
 ## ***Assembly***
  
 
+## Belt Path
+
 
 
 
